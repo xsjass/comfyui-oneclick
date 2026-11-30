@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+.venv/
+venv/
+build-venv/
+.idea/
+.vscode/
+
+# internal working notes
+HANDOFF.md
